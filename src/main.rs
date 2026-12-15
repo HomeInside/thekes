@@ -77,6 +77,9 @@ fn main() {
             ..TitleBar::window_options()
         };
 
+        cx.set_app_identity("org.homeinside.thekes", "Thekes");
+        cx.activate(true);
+
         gpui_kit::open_window(window_options, cx, |window, cx| {
             window.set_window_title(consts::APP_NAME);
 
